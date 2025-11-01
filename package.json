@@ -1,0 +1,46 @@
+{
+  "name": "monad-chess",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev:next": "next dev",
+    "dev:server": "node dist_server/server.mjs",
+    "dev": "npm run build:server && concurrently \"npm:dev:next\" \"npm:dev:server\"",
+    "build": "npm run build:server && next build",
+    "start": "npm run build && node dist_server/server.mjs & next start",
+    "lint": "eslint",
+    "build:server": "tsc --project tsconfig.server.json"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.90.5",
+    "chess.js": "^1.4.0",
+    "color-hash": "^2.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "ethers": "^6.15.0",
+    "express": "^5.1.0",
+    "js-chess-engine": "^1.0.2",
+    "next": "16.0.1",
+    "primeicons": "^7.0.0",
+    "primereact": "^10.9.7",
+    "react": "19.2.0",
+    "react-chessboard": "^5.8.3",
+    "react-dom": "19.2.0",
+    "stockfish": "^17.1.0",
+    "unique-names-generator": "^4.7.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.5",
+    "@types/node": "^20.19.24",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "concurrently": "^9.2.1",
+    "eslint": "^9",
+    "eslint-config-next": "16.0.1",
+    "tailwindcss": "^4",
+    "ts-node": "^10.9.2",
+    "typescript": "^5"
+  }
+}
